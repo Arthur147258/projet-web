@@ -215,3 +215,36 @@ footer {
     font-size: 30px;
   }
 }
+/* Change les couleurs principales lorsque le mode sombre est actif */
+body.dark-mode {
+  color: #ffffff;
+  background: #000000;
+}
+
+body.dark-mode header,
+body.dark-mode main,
+body.dark-mode footer,
+body.dark-mode nav a,
+body.dark-mode #theme-button {
+  color: #ffffff;
+  background: #000000;
+  border-color: #555555;
+}
+
+body.dark-mode .presentation-text h1,
+body.dark-mode .explanation h2,
+body.dark-mode .explanation p,
+body.dark-mode .logo,
+body.dark-mode footer {
+  color: #ffffff;
+}
+
+body.dark-mode .video,
+body.dark-mode .presentation-image {
+  background: #111111;
+  border-color: #555555;
+}
+
+body.dark-mode nav a {
+  border: 2px solid #dc2626;
+}
