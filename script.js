@@ -1,19 +1,39 @@
 // Le script de tout le site, chargé par chaque page avec defer.
+// Mémorise le thème choisi par l'utilisateur dans le navigateur.
+const savedTheme = localStorage.getItem("theme");
+
+// Applique automatiquement le mode sombre au chargement de la page.
+if (savedTheme === "dark") {
+  document.body.classList.add("dark-mode");
+}
+
 // Sélectionne le bouton permettant de changer le thème.
 const themeButton = document.querySelector("#theme-button");
 
-// Écoute le clic sur le bouton sans utiliser onclick dans le HTML.
-themeButton.addEventListener("click", function () {
-  // Ajoute ou retire la classe dark-mode sur toute la page.
-  document.body.classList.toggle("dark-mode");
-
-  // Change le texte du bouton selon le thème actif.
+// Vérifie que le bouton existe sur la page.
+if (themeButton) {
+  // Affiche le texte correspondant au thème déjà enregistré.
   if (document.body.classList.contains("dark-mode")) {
     themeButton.textContent = "Mode clair";
   } else {
     themeButton.textContent = "Mode sombre";
   }
-});
+
+  // Écoute le clic sur le bouton sans utiliser onclick dans le HTML.
+  themeButton.addEventListener("click", function () {
+    // Ajoute ou retire la classe dark-mode sur toute la page.
+    document.body.classList.toggle("dark-mode");
+
+    // Vérifie si le mode sombre est maintenant actif.
+    if (document.body.classList.contains("dark-mode")) {
+      themeButton.textContent = "Mode clair";
+      localStorage.setItem("theme", "dark");
+    } else {
+      themeButton.textContent = "Mode sombre";
+      localStorage.setItem("theme", "light");
+    }
+  });
+}
 // Sélectionne tous les boutons qui ouvrent une fenêtre pop-up.
 const popupButtons = document.querySelectorAll("[data-popup]");
 
