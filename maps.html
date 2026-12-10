@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CS2 Smokes — Cartes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- En-tête commun aux pages du site -->
+  <header>
+    <div class="logo">
+      <p>CS2</p>
+      <p>Smokes</p>
+    </div>
+
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="maps.html">Maps</a>
+    </nav>
+
+    <button id="theme-button" type="button">Mode sombre</button>
+  </header>
+
+  <main>
+    <!-- Présentation des positions disponibles sur Dust 2 -->
+    <section class="map-feature">
+      <h1>Dust 2</h1>
+
+      <div class="map-sides">
+        <!-- Positions du camp CT -->
+        <article class="ct-positions">
+          <h2>CT</h2>
+          <ul>
+            <li><button type="button" data-popup="outside-mid">outside mid</button></li>
+            <li><button type="button" data-popup="main">main</button></li>
+            <li><button type="button" data-popup="short-dispar">short dispar</button></li>
+          </ul>
+        </article>
+
+        <!-- Positions du camp T -->
+        <article class="t-positions">
+          <h2>T</h2>
+          <ul>
+            <li><button type="button" data-popup="double-porte-mid">double porte mid</button></li>
+            <li><button type="button" data-popup="short-mid">short mid</button></li>
+            <li><button type="button" data-popup="double-porte-b">double porte B</button></li>
+            <li><button type="button" data-popup="window-b">window B</button></li>
+            <li><button type="button" data-popup="longue-a">longue A</button></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Fenêtre pop-up pour outside mid -->
+    <dialog id="outside-mid">
+      <h2>Outside mid</h2>
+      <div class="popup-images">
+        <figure>
+          <img src="images/outside-mid-1.jpg" alt="Smoke outside mid, première étape">
+        </figure>
+        <figure>
+          <img src="images/outside-mid-2.jpg" alt="Smoke outside mid, deuxième étape">
+        </figure>
+        <figure>
+          <img src="images/outside-mid-3.jpg" alt="Smoke outside mid, troisième étape">
+        </figure>
+      </div>
+      <p>Place-toi à la position indiquée, vise le point précis puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <!-- Fenêtre pop-up pour main -->
+    <dialog id="main">
+      <h2>Main</h2>
+      <div class="popup-images">
+        <figure>
+          <img src="images/main-1.jpg" alt="Smoke main, première étape">
+        </figure>
+        <figure>
+          <img src="images/main-2.jpg" alt="Smoke main, deuxième étape">
+        </figure>
+        <figure>
+          <img src="images/main-3.jpg" alt="Smoke main, troisième étape">
+        </figure>
+      </div>
+      <p>Place-toi à la position indiquée, vise le point précis puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <!-- Fenêtre pop-up pour short dispar -->
+    <dialog id="short-dispar">
+      <h2>Short dispar</h2>
+      <div class="popup-images">
+        <figure>
+          <img src="images/short-dispar-1.jpg" alt="Smoke short dispar, première étape">
+        </figure>
+        <figure>
+          <img src="images/short-dispar-2.jpg" alt="Smoke short dispar, deuxième étape">
+        </figure>
+        <figure>
+          <img src="images/short-dispar-3.jpg" alt="Smoke short dispar, troisième étape">
+        </figure>
+      </div>
+      <p>Place-toi à la position indiquée, vise le point précis puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <!-- Fenêtre pop-up pour double porte mid -->
+    <dialog id="double-porte-mid">
+      <h2>Double porte mid</h2>
+      <div class="popup-images">
+        <figure>
+          <img src="images/double-porte-mid-1.jpg" alt="Smoke double porte mid, première étape">
+        </figure>
+        <figure>
+          <img src="images/double-porte-mid-2.jpg" alt="Smoke double porte mid, deuxième étape">
+        </figure>
+        <figure>
+          <img src="images/double-porte-mid-3.jpg" alt="Smoke double porte mid, troisième étape">
+        </figure>
+      </div>
+      <p>Place-toi à la position indiquée, vise le point précis puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <!-- Fenêtre pop-up pour short mid -->
+    <dialog id="short-mid">
+      <h2>Short mid</h2>
+      <div class="popup-images">
+        <figure>
+          <img src="images/short-mid-1.jpg" alt="Smoke short mid, première étape">
+        </figure>
+        <figure>
+          <img src="images/short-mid-2.jpg" alt="Smoke short mid, deuxième étape">
+        </figure>
+        <figure>
+          <img src="images/short-mid-3.jpg" alt="Smoke short mid, troisième étape">
+        </figure>
+      </div>
+      <p>Place-toi à la position indiquée, vise le point précis puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <!-- Fenêtre pop-up pour double porte B -->
+    <dialog id="double-porte-b">
+      <h2>Double porte B</h2>
+      <div class="popup-images">
+        <figure>
+          <img src="images/double-porte-b-1.jpg" alt="Smoke double porte B, première étape">
+        </figure>
+        <figure>
+          <img src="images/double-porte-b-2.jpg" alt="Smoke double porte B, deuxième étape">
+        </figure>
+        <figure>
+          <img src="images/double-porte-b-3.jpg" alt="Smoke double porte B, troisième étape">
+        </figure>
+      </div>
+      <p>Place-toi à la position indiquée, vise le point précis puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <!-- Fenêtre pop-up pour window B -->
+    <dialog id="window-b">
+      <h2>Window B</h2>
+      <div class="popup-images">
+        <figure>
+          <img src="images/window-b-1.jpg" alt="Smoke window B, première étape">
+        </figure>
+        <figure>
+          <img src="images/window-b-2.jpg" alt="Smoke window B, deuxième étape">
+        </figure>
+        <figure>
+          <img src="images/window-b-3.jpg" alt="Smoke window B, troisième étape">
+        </figure>
+      </div>
+      <p>Place-toi à la position indiquée, vise le point précis puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <!-- Fenêtre pop-up pour longue A -->
+    <dialog id="longue-a">
+      <h2>Longue A</h2>
+      <div class="popup-images">
+        <figure>
+          <img src="images/longue-a-1.jpg" alt="Smoke longue A, première étape">
+        </figure>
+        <figure>
+          <img src="images/longue-a-2.jpg" alt="Smoke longue A, deuxième étape">
+        </figure>
+        <figure>
+          <img src="images/longue-a-3.jpg" alt="Smoke longue A, troisième étape">
+        </figure>
+      </div>
+      <p>Place-toi à la position indiquée, vise le point précis puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <!-- Noms des autres cartes disponibles -->
+    <section class="map-list">
+      <article>
+        <h2>Mirage</h2>
+      </article>
+      <article>
+        <h2>Inferno</h2>
+      </article>
+      <article>
+        <h2>Nuke</h2>
+      </article>
+    </section>
+  </main>
+
+  <!-- Informations du projet -->
+  <footer>
+    <p>Prénom Nom · 3MOCINF1 · Gymnase du Bugnon</p>
+  </footer>
+</body>
+</html>
