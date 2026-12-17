@@ -33,8 +33,8 @@
         <article class="ct-positions">
           <h2>CT</h2>
           <ul>
-            <li><button type="button" data-popup="sucide mid">outside mid</button></li>
-            <li><button type="button" data-popup="double porte A">main</button></li>
+            <li><button type="button" data-popup="suicide-mid">outside mid</button></li>
+            <li><button type="button" data-popup="double-porte-a">main</button></li>
           </ul>
         </article>
 
@@ -52,7 +52,7 @@
     </section>
 
     <!-- Fenêtre pop-up pour outside mid -->
-    <dialog id="sucide mid">
+    <dialog id="suicide-mid">
       <h2>Outside mid</h2>
       <div class="popup-images">
         <figure>
@@ -70,7 +70,7 @@
     </dialog>
 
     <!-- Fenêtre pop-up pour main -->
-    <dialog id="double porte A">
+    <dialog id="double-porte-a">
       <h2>Main</h2>
       <div class="popup-images">
         <figure>
@@ -159,18 +159,121 @@
       <button type="button" data-close>Fermer</button>
     </dialog>
 
-    <!-- Noms des autres cartes disponibles -->
-    <section class="map-list">
-      <article>
-        <h2>Mirage</h2>
-      </article>
-      <article>
-        <h2>Inferno</h2>
-      </article>
-      <article>
-        <h2>Nuke</h2>
-      </article>
+    <!-- Présentation des positions disponibles sur Mirage -->
+    <section class="map-feature">
+      <h1>Mirage</h1>
+
+      <div class="map-sides">
+        <!-- Positions du camp CT -->
+        <article class="ct-positions">
+          <h2>CT</h2>
+          <ul>
+            <li><button type="button" data-popup="mirage-escalier-rampe">Escalier A depuis la rampe</button></li>
+            <li><button type="button" data-popup="mirage-sous-escalier-a-depuis-rampe-a">En dessous des escaliers A</button></li>
+            <li><button type="button" data-popup="mirage-ct-depuis-rampe-a">Ct</button></li>
+          </ul>
+        </article>
+
+        <!-- Positions du camp T -->
+        <article class="t-positions">
+          <h2>T</h2>
+          <ul>
+            <li><button type="button" data-popup="mirage-escalier-rampe">Escalier A depuis la rampe</button></li>
+            <li><button type="button" data-popup="mirage-sous-escalier-a-depuis-rampe-a">En dessous des escaliers A</button></li>
+            <li><button type="button" data-popup="mirage-ct-depuis-rampe-a">Ct</button></li>
+            <li><button type="button" data-popup="mirage-window-t">Window depuis T</button></li>
+            <li><button type="button" data-popup="mirage-correction-t">Correction depuis T</button></li>
+            <li><button type="button" data-popup="mirage-short-t">Short depuis T</button></li>
+            <li><button type="button" data-popup="mirage-short-apps">Short depuis apps</button></li>
+            <li><button type="button" data-popup="mirage-kitchen-1-apps">Kitchen 1 depuis apps</button></li>
+            <li><button type="button" data-popup="mirage-kitchen-2-apps">Kitchen 2 depuis apps</button></li>
+            <li><button type="button" data-popup="mirage-ct3-banane">CT 3 depuis banane</button></li>
+            <li><button type="button" data-popup="mirage-boost-banane">Boost depuis banane</button></li>
+            <li><button type="button" data-popup="mirage-church-banane">Church depuis banane</button></li>
+          </ul>
+        </article>
+      </div>
     </section>
+
+    <!-- Fenêtres pop-up de Mirage -->
+    <dialog id="mirage-escalier-rampe">
+      <h2>Escalier A depuis la rampe</h2>
+      <p>Place-toi sur la rampe, vise le point indiqué puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <dialog id="mirage-sous-escalier-a">
+      <h2>En dessous des escaliers A</h2>
+      <p>Place-toi sous les escaliers A, vise le point indiqué puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <dialog id="mirage-rampe-a">
+      <h2>Depuis la rampe</h2>
+      <p>Place-toi à la position indiquée depuis la rampe, vise précisément puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <dialog id="mirage-window-t">
+      <h2>Window depuis T</h2>
+      <div class="popup-images">
+        <figure><img src="img/Mirage mid T 1.png" alt="Window depuis T, première étape"></figure>
+        <figure><img src="img/Mirage window 2.png" alt="Window depuis T, deuxième étape"></figure>
+        <figure><img src="img/Mirage window 3.png" alt="Window depuis T, troisième étape"></figure>
+      </div>
+      <p>Place-toi du côté T, vise la fenêtre puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <dialog id="mirage-correction-t">
+      <h2>Correction depuis T</h2>
+      <p>Place-toi depuis T, vise le point de départ puis ajuste la visée comme indiqué.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <dialog id="mirage-short-t">
+      <h2>Short depuis T</h2>
+      <p>Place-toi depuis T, vise le point précis puis lance la smoke vers le short.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <dialog id="mirage-short-apps">
+      <h2>Short depuis apps</h2>
+      <p>Place-toi depuis apps, vise la position indiquée puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <dialog id="mirage-kitchen-1-apps">
+      <h2>Kitchen 1 depuis apps</h2>
+      <p>Place-toi depuis apps, vise le premier point indiqué puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <dialog id="mirage-kitchen-2-apps">
+      <h2>Kitchen 2 depuis apps</h2>
+      <p>Place-toi depuis apps, vise le deuxième point indiqué puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <dialog id="mirage-ct3-banane">
+      <h2>CT 3 depuis banane</h2>
+      <p>Place-toi depuis la banane, vise précisément puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <dialog id="mirage-boost-banane">
+      <h2>Boost depuis banane</h2>
+      <p>Place-toi depuis la banane, vise le boost puis lance la smoke.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+    <dialog id="mirage-church-banane">
+      <h2>Church depuis banane</h2>
+      <p>Place-toi depuis la banane, vise le point indiqué puis lance la smoke vers church.</p>
+      <button type="button" data-close>Fermer</button>
+    </dialog>
+
+   
   </main>
 
   <!-- Informations du projet -->

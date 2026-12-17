@@ -214,7 +214,14 @@ footer {
   .presentation-text h1 {
     font-size: 30px;
   }
+
+  .map-sides,
+  .map-list,
+  .popup-images {
+    grid-template-columns: 1fr;
+  }
 }
+
 /* Change les couleurs principales lorsque le mode sombre est actif */
 body.dark-mode {
   color: #ffffff;
@@ -247,4 +254,159 @@ body.dark-mode .presentation-image {
 
 body.dark-mode nav a {
   border: 2px solid #dc2626;
+}
+
+body.dark-mode .map-feature,
+body.dark-mode .ct-positions,
+body.dark-mode .t-positions,
+body.dark-mode .map-list article,
+body.dark-mode dialog {
+  border-color: #555555;
+}
+
+body.dark-mode .ct-positions,
+body.dark-mode .t-positions,
+body.dark-mode .map-list article,
+body.dark-mode dialog {
+  color: #ffffff;
+  background: #111111;
+}
+
+body.dark-mode .ct-positions button,
+body.dark-mode .t-positions button {
+  color: #ffffff;
+  background: #111111;
+  border-color: #555555;
+}
+
+/* Pages des cartes */
+.map-feature {
+  padding: 35px 0 50px;
+  border-bottom: 1px solid #d8d8df;
+}
+
+.map-feature h1 {
+  margin: 0 0 25px;
+  font-size: 38px;
+  font-weight: normal;
+}
+
+.map-sides {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.ct-positions,
+.t-positions {
+  min-height: 150px;
+  padding: 20px;
+  border: 1px solid #d8d8df;
+  border-radius: 4px;
+}
+
+.ct-positions h2,
+.t-positions h2 {
+  margin: 0 0 15px;
+  font-weight: normal;
+}
+
+.ct-positions ul,
+.t-positions ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ct-positions li,
+.t-positions li {
+  margin: 8px 0;
+}
+
+.ct-positions button,
+.t-positions button {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  color: #3f4a55;
+  text-align: left;
+  background: #ffffff;
+  border: 1px solid #bfc1c7;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.ct-positions button:hover,
+.t-positions button:hover {
+  color: #ffffff;
+  background: #dc2626;
+  border-color: #dc2626;
+}
+
+.map-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  padding-top: 35px;
+}
+
+.map-list article {
+  padding: 25px;
+  text-align: center;
+  border: 1px solid #d8d8df;
+}
+
+dialog {
+  width: min(720px, calc(100% - 40px));
+  max-height: 80vh;
+  padding: 25px;
+  color: #3f4a55;
+  background: #ffffff;
+  border: 1px solid #bfc1c7;
+  border-radius: 5px;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+}
+
+dialog h2 {
+  margin-top: 0;
+}
+
+dialog [data-close] {
+  margin-top: 15px;
+  padding: 9px 16px;
+  color: #ffffff;
+  background: #dc2626;
+  border: 0;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.popup-images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.popup-images figure {
+  margin: 0;
+}
+
+.popup-images img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #bfc1c7;
+}
+
+.image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 150px;
+  color: #87929f;
+  background: #ebecef;
+  border: 1px dashed #bfc1c7;
 }

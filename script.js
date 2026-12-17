@@ -42,7 +42,7 @@ popupButtons.forEach(function (popupButton) {
   popupButton.addEventListener("click", function () {
     // Recherche la fenêtre dont l'identifiant correspond au bouton.
     const popupId = popupButton.dataset.popup;
-    const popup = document.querySelector("#" + popupId);
+    const popup = document.getElementById(popupId);
 
     // Affiche la fenêtre si elle existe dans la page.
     if (popup) {
