@@ -386,7 +386,8 @@ dialog [data-close] {
 
 .popup-images {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 1.4fr 1fr 1fr;
+  align-items: start;
   gap: 10px;
 }
 
