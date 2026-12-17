@@ -170,6 +170,7 @@ const translations = {
   "Image": "Image",
   "Texte": "Text",
   "Les informations sur les règles du jeu proviennent de la vidéo publiée sur YouTube et intégrée à la page d'accueil.": "The game rules information comes from the YouTube video embedded on the home page.",
+  "Les informations sur les règles du jeu proviennent de la vidéo publiée sur YouTube par le créateur français Shox.": "The game rules information comes from the YouTube video published by the French creator Shox.",
   "Voir la vidéo source": "Watch the source video",
   "Les illustrations du jeu et les captures utilisées pour montrer les positions des smokes proviennent du jeu Counter-Strike 2.": "The game illustrations and screenshots used to show smoke positions come from Counter-Strike 2.",
   "Les explications sur les grenades, les smokes et les différentes positions ont été adaptées à partir de connaissances générales sur Counter-Strike 2.": "The explanations of grenades, smokes and positions have been adapted from general knowledge of Counter-Strike 2.",
